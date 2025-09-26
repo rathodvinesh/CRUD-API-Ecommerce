@@ -1,0 +1,6 @@
+@CRUD_API_Ecommerce_HostAddress = http://localhost:5206
+
+GET {{CRUD_API_Ecommerce_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
